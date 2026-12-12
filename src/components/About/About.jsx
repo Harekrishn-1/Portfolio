@@ -1,8 +1,11 @@
 import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { FaReact, FaNodeJs, FaDocker, FaAws, FaGitAlt, FaLinux } from 'react-icons/fa'
-import { SiMongodb, SiRedis, SiExpress, SiNginx, SiJavascript, SiCplusplus } from 'react-icons/si'
+import { FaReact, FaNodeJs, FaDocker, FaGitAlt, FaLinux } from 'react-icons/fa'
+import {
+  SiMongodb, SiRedis, SiExpress, SiNginx, SiJavascript, SiCplusplus, SiRedux, SiMysql,
+  SiPython, SiLangchain, SiHuggingface, SiScikitlearn, SiStreamlit,
+} from 'react-icons/si'
 import './About.css'
 
 gsap.registerPlugin(ScrollTrigger)
@@ -13,7 +16,7 @@ const categories = [
     items: [
       { icon: <FaReact />, label: 'React' },
       { icon: <SiJavascript />, label: 'JavaScript' },
-      { icon: <SiExpress />, label: 'Redux' },
+      { icon: <SiRedux />, label: 'Redux' },
     ],
     accent: 'React, Redux Toolkit, Tailwind CSS',
   },
@@ -31,19 +34,30 @@ const categories = [
     items: [
       { icon: <SiMongodb />, label: 'MongoDB' },
       { icon: <SiRedis />, label: 'Redis' },
+      { icon: <SiMysql />, label: 'MySQL' },
     ],
-    accent: 'MongoDB (aggregation, indexing), Redis',
+    accent: 'MongoDB (aggregation, indexing), Redis, MySQL, ChromaDB',
+  },
+  {
+    title: 'AI / ML',
+    items: [
+      { icon: <SiPython />, label: 'Python' },
+      { icon: <SiLangchain />, label: 'LangChain' },
+      { icon: <SiHuggingface />, label: 'HuggingFace' },
+      { icon: <SiScikitlearn />, label: 'Scikit-learn' },
+      { icon: <SiStreamlit />, label: 'Streamlit' },
+    ],
+    accent: 'LangChain, RAG, Embeddings, Whisper, Sarvam AI, Mistral AI, Scikit-learn, XGBoost, Pandas, NumPy',
   },
   {
     title: 'Ship & Run',
     items: [
       { icon: <FaDocker />, label: 'Docker' },
-      { icon: <FaAws />, label: 'AWS' },
       { icon: <FaLinux />, label: 'Linux' },
       { icon: <SiNginx />, label: 'Nginx' },
       { icon: <FaGitAlt />, label: 'Git' },
     ],
-    accent: 'Docker, AWS EC2, Nginx, PM2, Linux',
+    accent: 'Docker, Docker Compose, Nginx, Linux, Git',
   },
 ]
 
@@ -79,12 +93,16 @@ function About() {
           <div className="about-bio">
             <p>
               Master of Computer Applications student at <strong>NIT Jamshedpur</strong>,
-              CGPA 8.23, graduating 2027.
+              CGPA 8.19, graduating 2027.
             </p>
             <p>
               I've shipped two full-stack products to production and I own the ops —
-              self-hosted Docker on EC2, Nginx reverse proxies, PM2, live disk resizes,
+              self-hosted Docker, Nginx reverse proxies, live disk resizes,
               secret rotations, 502/504 debugging.
+            </p>
+            <p>
+              I also build with AI and ML: a RAG assistant for meetings and videos, and a
+              music recommender inspired by Spotify Blend.
             </p>
             <p>
               I care about <span className="hl">shipping well</span> and being the
@@ -97,11 +115,11 @@ function About() {
                 <div className="stat-lbl">Live products</div>
               </div>
               <div className="stat">
-                <div className="stat-num">200+</div>
+                <div className="stat-num">300+</div>
                 <div className="stat-lbl">DSA solved</div>
               </div>
               <div className="stat">
-                <div className="stat-num">8.23</div>
+                <div className="stat-num">8.19</div>
                 <div className="stat-lbl">MCA CGPA</div>
               </div>
             </div>

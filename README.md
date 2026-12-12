@@ -37,7 +37,6 @@ Output goes to `dist/`. Deploy that folder to Vercel, Netlify or GitHub Pages.
 ## What to update
 
 - `src/components/Home/Home.jsx` — line with `PLACE_YOUR_RESUME_ID` → put your Google Drive resume file ID
-- Instagram link in `Home.jsx` and `Contact.jsx` — currently points to instagram.com; update with your handle if you want
 - Any project descriptions in `src/components/Projects/Projects.jsx`
 
 ## Structure
@@ -51,7 +50,7 @@ src/
     ├── Nav/
     ├── Home/               # hero + animated terminal
     ├── About/              # bio + skill cards
-    ├── Projects/           # CodeSprint + Goals Tracker
+    ├── Projects/           # CodeSprint, Goals Tracker, AI Video Assistant, Music Blend
     ├── Achievements/       # yoga medals + technical wins
     └── Contact/            # email + socials
 ```

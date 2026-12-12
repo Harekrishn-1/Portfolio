@@ -2,18 +2,21 @@ import { useEffect, useState } from 'react'
 import TypingEffect from 'react-typing-effect'
 import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
-import { FaLinkedin, FaGithub, FaInstagram } from 'react-icons/fa'
+import { FaLinkedin, FaGithub } from 'react-icons/fa'
 import { HiMail } from 'react-icons/hi'
 import './Home.css'
 
 const codeLines = [
   { text: "$ whoami", type: 'cmd' },
-  { text: "hare-krishn: full-stack developer", type: 'out' },
+  { text: "hare-krishn: full-stack developer | ai/ml engineer", type: 'out' },
   { text: "$ cat /projects/status", type: 'cmd' },
   { text: "codesprint.harekrishn.me    [ONLINE]", type: 'ok' },
   { text: "goalstracker.harekrishn.me  [ONLINE]", type: 'ok' },
+  { text: "ai-video-assistant          [GITHUB]", type: 'ok' },
+  { text: "music-blend                 [GITHUB]", type: 'ok' },
   { text: "$ ls skills/", type: 'cmd' },
-  { text: "react  node  mongo  docker  aws  linux", type: 'out' },
+  { text: "react  node  mongo  docker  linux", type: 'out' },
+  { text: "python  langchain  rag  scikit-learn", type: 'out' },
   { text: "$ available_for_internship", type: 'cmd' },
   { text: "→ true", type: 'ret' },
 ]
@@ -79,7 +82,7 @@ function Home() {
             <span className="hero-l2">HARE KRISHN</span>
             <span className="hero-l3">
               <TypingEffect
-                text={['FULL-STACK DEVELOPER', 'OPEN TO WORK', 'PROBLEM SOLVER']}
+                text={['FULL-STACK DEVELOPER', 'AI & ML ENGINEER', 'OPEN TO WORK', 'PROBLEM SOLVER']}
                 speed={90}
                 eraseSpeed={45}
                 eraseDelay={1400}
@@ -91,7 +94,7 @@ function Home() {
 
           <p className="hero-tag">
             I build full-stack systems <span className="hl">and keep them running in production</span> —
-            self-hosted execution engines, live databases, real incidents, real fixes.
+            self-hosted execution engines, live databases, real incidents, real fixes. I also build AI apps with RAG and machine learning.
           </p>
 
           <div className="hero-cta">
@@ -108,7 +111,6 @@ function Home() {
           <div className="hero-socials">
             <a href="https://github.com/Harekrishn-1" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><FaGithub /></a>
             <a href="https://www.linkedin.com/in/hare-krishn-pachauri-18976a217/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><FaLinkedin /></a>
-            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><FaInstagram /></a>
             <a href="mailto:harekrishnpachauri@gmail.com" aria-label="Email"><HiMail /></a>
           </div>
         </div>

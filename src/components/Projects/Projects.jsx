@@ -8,15 +8,15 @@ const projects = [
   {
     n: '01',
     title: 'CodeSprint',
-    tag: 'MERN · Docker · AWS',
+    tag: 'MERN · Docker',
     desc: 'A coding-judge platform with a self-hosted execution engine and a spaced-repetition Revision Contest built from a user\'s solved history. JWT auth with Redis blocklist, admin bulk-import, AI doubt assistant.',
-    stack: ['MongoDB', 'Express', 'React', 'Node.js', 'Redis', 'Docker', 'AWS EC2', 'Nginx', 'Judge0'],
+    stack: ['MongoDB', 'Express', 'React', 'Node.js', 'Redis', 'Docker', 'Nginx', 'Judge0'],
     live: 'https://codesprint.harekrishn.me',
     code: 'https://github.com/Harekrishn-1/CodesprintProject',
     highlights: [
       'Self-hosted Judge0 execution engine',
       'Revision contest via MongoDB aggregation',
-      'Live production on 1 GB EC2 instance',
+      'Live in production',
     ],
   },
   {
@@ -31,6 +31,32 @@ const projects = [
       'Guest → user data migration',
       'Category, time-slot & progress tracking',
       'Admin dashboard with activity stats',
+    ],
+  },
+  {
+    n: '03',
+    title: 'AI Video Assistant',
+    tag: 'Python · LangChain · RAG',
+    desc: 'Turns a YouTube link or a local audio/video file into a transcript, summary, action items, key decisions and open questions, then lets you chat with it. English runs on Whisper; Hinglish goes through Sarvam AI.',
+    stack: ['Python', 'LangChain', 'Mistral AI', 'Whisper', 'Sarvam AI', 'HuggingFace', 'ChromaDB', 'Streamlit'],
+    code: 'https://github.com/Harekrishn-1/AI-Video-Assistant',
+    highlights: [
+      'RAG chat over the transcript',
+      'Map-reduce summarisation for long recordings',
+      'Separate vector collection per meeting',
+    ],
+  },
+  {
+    n: '04',
+    title: 'Music Blend',
+    tag: 'Machine Learning · Recommendation',
+    desc: 'A content-based music recommender built on audio features from 5,000+ songs. It builds a taste fingerprint from listening history and recommends songs from one user\'s library to another, similar to Spotify Blend.',
+    stack: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'XGBoost', 'K-Means'],
+    code: 'https://github.com/Harekrishn-1/Music-Blend',
+    highlights: [
+      'K-Means vibe clusters from audio features',
+      'Taste fingerprint using predict_proba',
+      'Blend recommendations between two users',
     ],
   },
 ]
@@ -70,7 +96,7 @@ function Projects() {
       <div className="wrap">
         <div className="proj-title section-title">02 // Projects</div>
         <h2 className="proj-heading section-heading">
-          Built end to end. <em>Both live.</em>
+          Built end to end. <em>Web and AI.</em>
         </h2>
 
         <div className="proj-list">
@@ -83,10 +109,12 @@ function Projects() {
             >
               <div className="proj-card-top">
                 <span className="proj-num">{p.n}</span>
-                <span className="proj-live">
-                  <span className="live-dot"></span>
-                  LIVE
-                </span>
+                {p.live && (
+                  <span className="proj-live">
+                    <span className="live-dot"></span>
+                    LIVE
+                  </span>
+                )}
               </div>
 
               <h3 className="proj-name">{p.title}</h3>
@@ -104,9 +132,11 @@ function Projects() {
               </div>
 
               <div className="proj-links">
-                <a href={p.live} target="_blank" rel="noopener noreferrer" className="pl-primary">
-                  <FiExternalLink /> Visit live
-                </a>
+                {p.live && (
+                  <a href={p.live} target="_blank" rel="noopener noreferrer" className="pl-primary">
+                    <FiExternalLink /> Visit live
+                  </a>
+                )}
                 <a href={p.code} target="_blank" rel="noopener noreferrer" className="pl-ghost">
                   <FiGithub /> Code
                 </a>

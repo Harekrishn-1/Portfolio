@@ -128,3 +128,6 @@
   color: var(--muted);
   line-height: 1.5;
 }
+
+/* odd last card fills the row */
+.skill-card:last-child:nth-child(odd) { grid-column: 1 / -1; }

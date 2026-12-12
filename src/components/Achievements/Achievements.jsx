@@ -36,7 +36,7 @@ const items = [
   {
     icon: <FaCode />,
     metal: 'code',
-    title: '200+ DSA & SQL Problems',
+    title: '300+ DSA & SQL Problems',
     context: 'LeetCode · GFG · HackerRank',
     detail: 'Consistent problem-solving across platforms.',
   },

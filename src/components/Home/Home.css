@@ -188,10 +188,11 @@
   padding: 22px 22px 26px;
   font-size: 14px;
   line-height: 1.85;
-  min-height: 340px;
+  min-height: 400px;
   position: relative;
 }
 .term-line {
+  white-space: pre-wrap;
   animation: type-in 0.3s ease;
 }
 @keyframes type-in {

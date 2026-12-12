@@ -1,7 +1,7 @@
 import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { FaLinkedin, FaGithub, FaInstagram } from 'react-icons/fa'
+import { FaLinkedin, FaGithub } from 'react-icons/fa'
 import { HiMail, HiArrowRight } from 'react-icons/hi'
 import { SiLeetcode, SiGeeksforgeeks, SiHackerrank } from 'react-icons/si'
 import './Contact.css'
@@ -41,9 +41,6 @@ function Contact() {
           </a>
           <a href="https://www.linkedin.com/in/hare-krishn-pachauri-18976a217/" target="_blank" rel="noopener noreferrer">
             <FaLinkedin /> <span>LinkedIn</span>
-          </a>
-          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
-            <FaInstagram /> <span>Instagram</span>
           </a>
           <a href="https://leetcode.com/u/pachauriharekrishn123/" target="_blank" rel="noopener noreferrer">
             <SiLeetcode /> <span>LeetCode</span>
